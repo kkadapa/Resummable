@@ -6,6 +6,8 @@ A production-ready agentic workflow designed to critique and rewrite resumes bas
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![React](https://img.shields.io/badge/react-18+-61dafb.svg)
 
+![Resummable Demo](Resummable.png)
+
 ## 🏗 Architecture
 
 The core of the application is a stateful graph orchestrated by **LangGraph**. It follows a cyclic workflow to iteratively improve the resume.
